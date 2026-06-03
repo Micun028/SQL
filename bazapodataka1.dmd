@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="bazapodataka1" id="C4F1133A-7D83-56CD-6A15-1046426CF994" version="3.5">
+<createdBy>Ucenik</createdBy>
+<createdTime>2021-10-18 10:52:18 UTC</createdTime>
+<ownerDesignName>bazapodataka1</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>C4F1133A-7D83-56CD-6A15-1046426CF994</designId>
+</OSDM_Design>
